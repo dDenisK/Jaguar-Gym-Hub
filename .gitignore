@@ -1,0 +1,54 @@
+# Змінні середовища та секретні ключі (БД, платіжний API, ключ підпису QR)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Frontend (Node.js / React / Vite)
+node_modules/
+dist/
+dist-ssr/
+.vite/
+*.local
+coverage/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Backend (Python / FastAPI)
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+ENV/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Логи
+*.log
+logs/
+
+# Локальні бази даних, дампи та резервні копії
+*.sqlite3
+*.db
+*.dump
+backups/
+
+# Середовища розробки (IDE)
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Системні файли ОС (Windows / macOS)
+.DS_Store
+Thumbs.db
+desktop.ini
